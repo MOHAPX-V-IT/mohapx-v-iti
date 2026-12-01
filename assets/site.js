@@ -26,10 +26,10 @@
       : (light ? '#F4F2EE' : '#09090C');
     document.getElementById('nav').setAttribute('aria-label',en ? 'Main navigation' : 'Основная навигация');
     menuButton.setAttribute('aria-label',menuOpen ? (en ? 'Close menu' : 'Закрыть меню') : (en ? 'Open menu' : 'Открыть меню'));
-    const portrait = document.querySelector('.portrait img');
+    const portrait = document.querySelector('.editorial-portrait img, .portrait img');
     if (portrait) portrait.alt = en ? 'Aleksei Maryshev' : 'Алексей Марышев';
     if (page === 'resume') {
-      document.title = en ? 'Aleksei Maryshev — Fullstack Developer · Résumé' : 'Алексей Марышев — Fullstack Developer · Резюме';
+      document.title = en ? 'Aleksei Maryshev — Forward Deployed Engineer · Résumé' : 'Алексей Марышев — Forward Deployed Engineer · Резюме';
     } else {
       document.title = page === 'calculator'
         ? (en ? 'AI solution payback calculator — MOHAPX-V-IT' : 'Калькулятор окупаемости AI-решения — MOHAPX-V-IT')

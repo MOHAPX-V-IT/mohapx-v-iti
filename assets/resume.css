@@ -119,6 +119,7 @@
 }
 
 .resume-project a,
+.resume-points a,
 .resume-contact a {
   color: var(--acc);
   text-decoration: underline;
@@ -127,6 +128,12 @@
 
 .resume-content a:hover {
   color: var(--acc-2);
+}
+
+@media (min-width: 760px) {
+  .resume-education-list.resume-certificates {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
